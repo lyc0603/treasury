@@ -1,10 +1,10 @@
-# [Project Name]
+# Treasury
 
 ## Setup
 
 ```
-git clone [HTTPS/SSH URL]
-cd [project-name]
+git clone https://github.com/lyc0603/treasury.git
+cd treasury
 ```
 
 ### Give execute permission to your script and then run `setup_repo.sh`

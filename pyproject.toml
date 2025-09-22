@@ -22,6 +22,10 @@ dependencies = [
     "requests",
     "matplotlib",
     "seaborn",
+    "DatastreamPy",
+    "pyarrow",
+    "fastparquet",
+    "jellyfish",
 ]
 
 [project.optional-dependencies]
